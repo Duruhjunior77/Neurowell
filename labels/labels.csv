@@ -1,0 +1,5 @@
+file,label
+eeg_baseline.csv,0
+eeg_nback.csv,1
+eeg_stroop.csv,1
+eeg_breathing.csv,0
