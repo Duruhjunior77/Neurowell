@@ -1,9 +1,9 @@
-import yaml, os
+import os
+import yaml
 
-def load_cfg(path="config.yaml"):
+def load_cfg(path=None):
+    if path is None:
+        path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "config.yaml"))
     with open(path, "r") as f:
         return yaml.safe_load(f)
 
-def makedirs(*paths):
-    for p in paths:
-        os.makedirs(p, exist_ok=True)
